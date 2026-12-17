@@ -4,7 +4,7 @@ import dotnetWasm from "@yamachu/vite-plugin-dotnet-wasm";
 export default defineConfig({
   plugins: [
     dotnetWasm({
-      projectPath: "../dotnet-wasm/dotnet-wasm.csproj",
+      projectPath: "../dotnet-wasm-net11/dotnet-wasm.csproj",
     }),
   ],
 });
