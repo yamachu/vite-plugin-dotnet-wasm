@@ -485,3 +485,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+#
+wwwroot/_framework/dotnet.d.ts
