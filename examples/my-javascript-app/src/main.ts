@@ -1,5 +1,7 @@
 import "./style.css";
-// @ts-expect-error: 型定義がないけど、問題ない
+/**
+ * net10 が対象の場合、型定義がないため @ts-expect-error を使用
+ */
 import { setupDotnet } from "./dotnetWasm.js";
 
 document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
